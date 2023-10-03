@@ -1,3 +1,3 @@
 # Studieteknik
 
-###[Se Målpind](http://example.com)
+### [Se Målpind](http://example.com)
