@@ -14,4 +14,13 @@
 
 [Myboard](https://github.com/users/AngeloEriksen/projects/1/views/1?layout=board)
 
+
+## Use Case
 ![WTF Joe](https://github.com/AngeloEriksen/Studieteknik/assets/141636503/e9782a88-3f5a-43af-9c99-38afeceac2d0)
+
+## Wireframe
+![Test - 123](https://github.com/AngeloEriksen/Studieteknik/assets/141636503/c5c3a87e-3572-4b3f-8f75-3d5956964bb4)
+
+## Mockup
+![Tech Something!](https://github.com/AngeloEriksen/Studieteknik/assets/141636503/cb85e3d6-626e-4303-931f-9c34c122aced)
+
