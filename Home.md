@@ -12,4 +12,4 @@
 * [Lists](https://github.com/AngeloEriksen/Studieteknik/blob/main/Opgave%206.png)
 * [Paragraphs](https://github.com/AngeloEriksen/Studieteknik/blob/main/Opgave%207.png)
 
-[Myboard](https://github.com/users/AngeloEriksen/projects/1/views/1)
+[Myboard](https://github.com/users/AngeloEriksen/projects/1/views/1?layout=board)
