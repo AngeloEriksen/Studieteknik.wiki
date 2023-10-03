@@ -1,3 +1,3 @@
 # Studieteknik
 
-### [Se Målpind](http://example.com)
+### [Se Målpind](https://github.com/AngeloEriksen/Studieteknik/wiki#se-m%C3%A5lpind)
