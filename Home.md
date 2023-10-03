@@ -1,3 +1,3 @@
 # Studieteknik
 
-### Målpind : [Se målpind](www.google.com)
+### Målpind : [Se målpind]
