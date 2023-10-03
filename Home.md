@@ -13,3 +13,5 @@
 * [Paragraphs](https://github.com/AngeloEriksen/Studieteknik/blob/main/Opgave%207.png)
 
 [Myboard](https://github.com/users/AngeloEriksen/projects/1/views/1?layout=board)
+
+![WTF Joe](https://github.com/AngeloEriksen/Studieteknik/assets/141636503/e9782a88-3f5a-43af-9c99-38afeceac2d0)
